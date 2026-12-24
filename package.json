@@ -1,0 +1,14 @@
+{
+  "name": "localfinkit-validator",
+  "version": "1.0.0",
+  "description": "Zero-dependency local SEPA XML (ISO 20022 pain.001/pain.008) & Factur-X / ZUGFeRD (EN 16931 PDF/A-3) validator and inspector.",
+  "main": "facturx-engine.js",
+  "bin": {
+    "localfinkit": "./validate-cli.js"
+  },
+  "keywords": [
+    "sepa", "pain.001", "pain.008", "iso20022", "factur-x", "zugferd",
+    "en16931", "e-invoicing", "pdfa-3", "iban", "schematron", "chorus-pro"
+  ],
+  "license": "MIT"
+}
