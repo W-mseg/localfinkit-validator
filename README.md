@@ -2,6 +2,11 @@
 
 Zero-dependency JavaScript CLI & library to **validate SEPA `pain.001` / `pain.008` XML bank batches** and **extract + inspect Factur-X 1.07 / ZUGFeRD 2.3 `PDF/A-3` hybrid invoices** 100% locally (zero cloud upload, GDPR-safe).
 
+**Live Client-Side Web Validators & Offline Enterprise Suite:**
+- Francais : https://localfinkit.marco-segretario2705.workers.dev/
+- English : https://localfinkit.marco-segretario2705.workers.dev/en
+- Deutsch : https://localfinkit.marco-segretario2705.workers.dev/de
+
 ## Quick CLI Usage
 
 ```bash
